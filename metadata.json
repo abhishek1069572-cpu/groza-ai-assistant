@@ -1,0 +1,6 @@
+{
+  "name": "Groza Assistant",
+  "description": "An advanced AI Voice Assistant offering voice control simulation, system diagnosis, full-stack coding utilities, error healing workflows, and real-time Gemini-powered assistant responses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
